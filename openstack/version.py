@@ -20,4 +20,4 @@ warnings.warn(
     DeprecationWarning,
 )
 
-__version__ = pbr.version.VersionInfo('openstacksdk').version_string()
+__version__ = "4.27.0"
